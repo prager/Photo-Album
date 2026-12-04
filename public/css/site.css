@@ -1,0 +1,43 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #24231f;
+    background: #f5f2eb;
+}
+
+body {
+    min-width: 20rem;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+
+.page {
+    width: min(38rem, calc(100% - 3rem));
+    padding: 3rem 0;
+}
+
+.eyebrow {
+    color: #6b6255;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0.5rem 0;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    letter-spacing: -0.06em;
+}
+
+.intro {
+    font-size: 1.25rem;
+}
+
+.status {
+    margin-top: 2rem;
+    color: #6b6255;
+    line-height: 1.6;
+}
